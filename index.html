@@ -6,9 +6,53 @@
     <title> Document </title>
 
     <style> 
+
+        :root {
+            --color-pink: #F9B2D7;
+            --color-sky: #CFECF3;
+        }
+        body {
+            font-family: monospace;
+            background-color: var(--color-sky); 
+        }
         h2,h3,h4,h5,h6{ 
             font-family: inherit;
             color: rgb(167, 11, 133);
+        }
+
+        #para1, #para2, #para4
+        { font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: pink;
+            }
+        #para3, #para5 
+        {
+            color:#0e18e1;
+        }
+        .text-bold { 
+            font-weight: bold;
+        } 
+        .italic 
+        {
+            font-style: italic;
+        }
+        .card 
+        {
+            border: 1px solid red;
+            border-radius: 4px;
+            width: 200px; 
+            text-align: center;
+        }
+        .phone-wrapper .phone-name, .phone-case .phone-name
+        {
+            color: green;
+        }
+        .phone-case .phone-sur, .phone-wrapper .phone-sur
+        {
+            color: pink;
+        }
+        .phone-name, .phone-sur
+        {
+            font-weight: bold ;
         }
     </style>
 </head>
@@ -24,10 +68,30 @@
 
 
     <p style="color: #e1430e; font-family: monospace; font-size: 30px;"> paragraph </p>
-    <p> bani <br> Dhakal </p> 
+    <p> bani <br> Dhakal </p>   <br> 
+
     <a style="text-decoration: none;" href=" https://www.google.com/?zx=1795324885196" > Google </a> <br> 
     <a href= " https://www.google.com/?zx=1795324885196" target=" _blank" > Google </a> <br> <br>
 
     <img src="./images/lollipop.jpeg" alt="" height="200" width="'200" style="object-fit:cover;"> <br>
-    <img src="./images/jungkook.jpg" alt="" height="300" width="300" style="object-fit:contain;">
+    <img src="./images/jungkook.jpg" alt="" height="300" width="300" style="object-fit:contain;"><br> <br> 
+
+    <p id="para1" class="text-bold italic"> HAPPY </p>
+    <p id="para2"> NEW </p>
+    <p id="para3" class="text-bold"> YEAR </p>
+    <p id="para4"> 2027 </p>
+    <p id="para5" class="text-bold italic"> SLAYYYY </p>
+
+    <div class="phone phone-wrapper"> 
+        <div class="card">
+            <p class="phone-name"> AVENGERS </p>
+            <p class="phone-sur"> DOOMSDAY </p>
+        </div>    
+    </div> <br> <br> 
+        <div class="phone phone-case">
+        <div class="card">
+            <p class="phone-name"> SPIDERMAN </p>
+            <p class="phone-sur"> CHISCHIS </p>
+        </div>
+    </div>
 </html>
